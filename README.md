@@ -187,6 +187,34 @@ by showing a static sneaker preview when reduced motion is enabled.
 Measure frame rate and loading time on lower-powered mobile devices,
 then evaluate further texture compression and rendering optimizations.
 
+
+## Week 8 — Assignment 1: Signature Shader Hero
+
+**Preview:** [View deployed hero](https://ai-internship-capstone-rj7s5a24g-nsikaks-projects.vercel.app/)
+
+Implemented a fullscreen, aurora-inspired GLSL shader hero using Three.js and React Three Fiber. The visual uses flowing dark teal and green light with mouse-responsive glow to create an interactive landing-page experience.
+
+### Implementation
+- Custom GLSL vertex and fragment shaders.
+- `u_time` uniform drives animated wave patterns.
+- `u_mouse` uniform enables cursor-responsive glow.
+- Responsive canvas scaling.
+- Dynamic loading with a fallback state.
+
+### Performance & Accessibility
+- Device pixel ratio capped at 1.5.
+- Animation pauses when the browser tab is hidden.
+- Respects `prefers-reduced-motion` by switching the canvas to demand rendering.
+- Hero text and CTA remain readable on narrow viewports.
+
+### Verification
+- Production build passed.
+- Vercel preview deployment reached **Ready**.
+- Mouse interaction, CTA navigation, responsive layout, reduced-motion behavior and hidden-tab pausing verified.
+
+### AI-in-the-loop development
+AI assisted with shader implementation, debugging and incremental refinements. Changes were reviewed, tested and guided through deliberate checkpoints rather than generated and accepted as a single batch.
+
 ## AI Assistance
 
 Claude Code is used throughout this project to assist with documentation, project setup, and development tasks.
