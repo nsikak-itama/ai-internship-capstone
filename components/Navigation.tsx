@@ -7,6 +7,7 @@ export default function Navigation() {
       <Link href="/settings">Settings</Link>
       <Link href="/health">Health</Link>
       <Link href="/sneaker-studio">Sneaker Studios</Link>
+      <Link href="/chat">Chat</Link>
     </nav>
   );
 }
